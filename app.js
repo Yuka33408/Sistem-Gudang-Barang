@@ -1,4 +1,3 @@
-/* Gudang Barang - versi statis. Port dari app.py + templates/index.html + dock.js */
 (function () {
   "use strict";
   var KEY = "gudang-data-v1", KEY_VIEW = "gudang-view";
