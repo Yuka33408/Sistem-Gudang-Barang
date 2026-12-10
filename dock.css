@@ -1,8 +1,3 @@
-/* ==========================================================
-   GUDANG: control room gelap. Sidebar, command bar, denah rak
-   dengan tabung isi, ban berjalan (queue), tumpukan palet (stack),
-   inspektur dari bawah layar.
-   ========================================================== */
 :root {
   --bg: #e1e6ed;
   --pn: #f3f5f8;
