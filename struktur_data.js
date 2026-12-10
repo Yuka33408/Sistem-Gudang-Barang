@@ -1,9 +1,3 @@
-/*
- * Port dari struktur_data.py (versi JavaScript untuk website statis).
- * Berisi: Stack, Queue (linked list), Linear Search, Binary Search,
- * Insertion Sort, Merge Sort. Tidak memakai Array.sort() bawaan.
- */
-
 function nilai(item, kunci) {
   var v = item[kunci];
   return typeof v === "string" ? v.toLowerCase() : v;
@@ -51,7 +45,7 @@ Queue.prototype.tampil = function () {
 
 // ---------------- SORTING ----------------
 function lebihBesar(a, b, kunci, menurun) {
-  // true jika a harus berada SETELAH b
+  
   return menurun ? nilai(a, kunci) < nilai(b, kunci) : nilai(a, kunci) > nilai(b, kunci);
 }
 
